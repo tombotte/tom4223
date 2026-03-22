@@ -1,0 +1,12 @@
+{
+  "name": "language-app",
+  "version": "1.0.0",
+  "description": "A simple language translation app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@vitalets/google-translate-api": "^6.1.0"
+  }
+}
